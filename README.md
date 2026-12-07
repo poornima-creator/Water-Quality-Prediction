@@ -42,7 +42,15 @@ The objective is to classify water samples as **Potable (1)** or **Non-Potable (
 - Matplotlib
 - Seaborn
 - Scikit-learn
+## 📁 Project Structure
 
+Water-Quality-Prediction/
+│
+├── water_quality_prediction.ipynb
+├── water_potability.csv
+├── requirements.txt
+├── .gitignore
+└── README.md
 ## ⚙️ Project Workflow
 
 1. Data Collection
